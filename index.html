@@ -249,9 +249,9 @@
   display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;
   gap:clamp(24px,4vw,64px)}
 .ph-copy,.ph-side{position:relative;z-index:3;align-self:end;padding:0 0 clamp(90px,13vw,190px)}
-.ph-copy{text-align:center;padding:0;align-self:center}
+.ph-copy{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
 .ph-copy .ph-actions{justify-content:center}
-.ph-side{text-align:center;padding:0;align-self:center}
+.ph-side{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
 .ph-side .ph-actions{justify-content:center}
 /* trust bar matches the hero gradient start so there is no seam */
 .trust-bar{background:#e7f1f1;border-bottom:0}
@@ -273,7 +273,6 @@
   color:var(--orange);line-height:1;font-variant-numeric:lining-nums}
 .ph-stat span{display:block;margin-top:12px;font-family:var(--roboto);font-weight:900;font-size:1.32rem;
   letter-spacing:.08em;text-transform:uppercase;color:var(--ink);line-height:1.4;-webkit-text-stroke:.4px var(--ink)}
-.ph-stat-accent{display:inline-block;font-size:1.55em;letter-spacing:.03em;color:var(--orange);line-height:1.2;margin-bottom:2px}
 
 /* Two buttons together */
 .ph-actions{display:flex}
@@ -525,7 +524,7 @@
   <div class="ph-grid">
     <h1 class="ph-word">Lallie Brar<span class="sr-only"> &mdash; Real Estate Broker in Brampton and the GTA</span></h1>
     <div class="ph-copy">
-      <div class="ph-stat"><strong>15+</strong><span><em class="ph-stat-accent">Years of Experience</em><br>in Real Estate</span></div>
+      <div class="ph-stat"><strong>15+</strong><span>Years of Experience<br>in Real Estate</span></div>
       <div class="ph-actions"><a href="/listings/" class="btn btn-primary">Explore the Listings</a></div>
     </div>
 
@@ -534,7 +533,7 @@
     </div>
 
     <div class="ph-side">
-      <div class="ph-stat"><strong>#1</strong><span><em class="ph-stat-accent">Most Trusted</em><br>Realtor in Ontario</span></div>
+      <div class="ph-stat"><strong>#1</strong><span>Most Trusted<br>Realtor in Ontario</span></div>
       <div class="ph-actions"><a href="#contact" class="btn btn-ghost">Book a Consultation</a></div>
     </div>
   </div>
