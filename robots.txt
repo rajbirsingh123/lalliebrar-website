@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_drafts (do not upload)/
+
+Sitemap: https://www.lalliebrar.com/sitemap.xml
