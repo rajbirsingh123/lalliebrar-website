@@ -35,10 +35,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&family=Roboto:wght@300;400;500;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=pf6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,7 +123,7 @@
 .mk-intro{background:var(--white);padding:104px 0 80px}
 .mk-intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
 .mk-intro h2{font-size:clamp(2.2rem,3.8vw,3.2rem);margin-bottom:20px}
-.mk-intro .lead{font-size:1.18rem;line-height:1.7;color:var(--ink);margin-bottom:16px}
+.mk-intro .lead{font-size:1.28rem;line-height:1.7;color:var(--ink);margin-bottom:16px}
 .mk-intro p{line-height:1.75;color:var(--ink-2)}
 .mk-promise{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .mk-promise li{display:flex;gap:14px;align-items:flex-start;background:var(--beige);border:1px solid var(--beige-2);border-radius:14px;padding:16px 18px;font-size:.98rem;line-height:1.5;color:var(--ink)}
@@ -140,7 +140,7 @@
 .mk-ch-num{position:absolute;left:16px;top:14px;background:rgba(4,62,82,.85);color:#fff;font:700 .74rem/1 var(--roboto);letter-spacing:.14em;padding:8px 12px;border-radius:999px;backdrop-filter:blur(4px)}
 .mk-ch-tx{padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
 .mk-ch h3{font-size:1.22rem;margin:0}
-.mk-ch p{color:var(--ink-2);font-size:.94rem;line-height:1.7;margin:0}
+.mk-ch p{color:var(--ink-2);font-size:1.04rem;line-height:1.7;margin:0}
 .mk-ch ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:7px}
 .mk-ch li{position:relative;padding-left:20px;font-size:.88rem;color:var(--ink);line-height:1.5}
 .mk-ch li::before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:50%;background:var(--orange)}
@@ -154,7 +154,7 @@
 .mk-tl{position:relative;padding:0 18px;text-align:center}
 .mk-tl .dot{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--orange);color:#fff;font:700 .72rem/1 var(--roboto);box-shadow:0 0 0 8px rgba(225,106,61,.18)}
 .mk-tl h3{font-size:1.05rem;margin:0 0 8px;color:#fff}
-.mk-tl p{font-size:.88rem;line-height:1.65;color:rgba(255,255,255,.75);margin:0}
+.mk-tl p{font-size:0.98rem;line-height:1.65;color:rgba(255,255,255,.75);margin:0}
 
 .mk-report{background:var(--white);padding:100px 0}
 .mk-report-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
@@ -193,7 +193,7 @@
 .mk-brand-photo figcaption{position:absolute;z-index:2;left:18px;right:18px;bottom:18px;background:rgba(4,62,82,.82);color:#fff;border-radius:14px;padding:14px 18px;backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mk-brand-photo figcaption b{display:block;font-size:1rem}
 .mk-brand-photo figcaption small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:3px}
-.mk-brand-photo .mk-sig{font-family:'Great Vibes',var(--script),cursive;font-size:1.9rem;color:#d4af37;line-height:1;white-space:nowrap}
+.mk-brand-photo .mk-sig{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-size:1.9rem;color:#d4af37;line-height:1;white-space:nowrap}
 .mk-brand-copy h2{font-size:clamp(2.2rem,3.8vw,3.2rem);margin:0 0 6px}
 .mk-brand-role{font-size:.86rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin:0 0 24px}
 .mk-brand-bio{font-size:1.1rem;line-height:1.8;color:var(--ink);margin:0 0 16px}
@@ -273,7 +273,7 @@
         </li>
     </ul>
     <div class="hright">
-      <a href="/#contact" class="cta-pill">Book a Consultation <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></a>
+      <a href="tel:+19053342615" class="cta-pill cta-phone" aria-label="Call Lallie Brar at +1 905-334-2615"><span class="cta-phone-txt"><small>Call or text</small><b>+1 905-334-2615</b></span><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></i></a>
       <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -297,7 +297,7 @@
         </div>
       </div>
       <div class="mk-hero-media reveal">
-        <video class="sp-hero-video mk-hero-video" autoplay muted loop playsinline preload="metadata" poster="/Images/videos/seller-hero.jpg" aria-label="For sale sign, keys handed over, a family in front of their new home">
+        <video class="sp-hero-video mk-hero-video" autoplay muted loop playsinline preload="none" poster="/Images/videos/seller-hero.jpg" aria-label="For sale sign, keys handed over, a family in front of their new home">
           <source src="/Images/videos/seller-hero.mp4" type="video/mp4">
         </video>
       </div>
@@ -307,7 +307,7 @@
   <section class="mk-brand" id="brand">
     <div class="wrap mk-brand-grid">
       <figure class="mk-brand-photo reveal">
-        <img src="/Images/lallie-cutout.png" alt="Lallie Brar, Real Estate Broker with Royal LePage Flower City Realty" width="1025" height="1534" loading="lazy" decoding="async">
+        <picture><source srcset="/Images/lallie-cutout.webp" type="image/webp"><img src="/Images/lallie-cutout.png" alt="Lallie Brar, Real Estate Broker with Royal LePage Flower City Realty" width="1025" height="1534" loading="lazy" decoding="async"></picture>
         <figcaption><span><b>Lallie Brar</b><small>Real Estate Broker</small></span><span class="mk-sig" aria-hidden="true">Lallie Brar</span></figcaption>
       </figure>
       <div class="mk-brand-copy reveal">
@@ -346,14 +346,14 @@
       </div>
       <div class="mk-sold-row reveal">
         <div class="sg-player mk-sold-tall">
-          <video preload="metadata" playsinline controls poster="/Images/videos/sold-29-rosebank-reel.jpg" aria-label="Just sold reel: 908-29 Rosebank Drive, Scarborough, sold by Lallie Brar">
+          <video preload="none" playsinline controls poster="/Images/videos/sold-29-rosebank-reel.jpg" aria-label="Just sold reel: 908-29 Rosebank Drive, Scarborough, sold by Lallie Brar">
             <source src="/Images/videos/sold-29-rosebank-reel.mp4" type="video/mp4">
           </video>
           <button type="button" class="sg-play" aria-label="Play"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
           <span class="mk-sold-tag">908 &ndash; 29 Rosebank Dr</span>
         </div>
         <div class="sg-player mk-sold-tall">
-          <video preload="metadata" playsinline controls poster="/Images/videos/just-sold-reel.jpg" aria-label="Just sold reel by Lallie Brar">
+          <video preload="none" playsinline controls poster="/Images/videos/just-sold-reel.jpg" aria-label="Just sold reel by Lallie Brar">
             <source src="/Images/videos/just-sold-reel.mp4" type="video/mp4">
           </video>
           <button type="button" class="sg-play" aria-label="Play"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -382,7 +382,7 @@
       <div class="sg-reel reveal" role="region" aria-label="Lallie's TikTok videos, scroll horizontally" tabindex="0">
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7639570382588022034.jpg" aria-label="Lallie Brar on TikTok, video 1 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7639570382588022034.jpg" aria-label="Lallie Brar on TikTok, video 1 of 6">
               <source src="/Images/videos/7639570382588022034.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 1"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -391,7 +391,7 @@
         </div>
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7621285496471227655.jpg" aria-label="Lallie Brar on TikTok, video 2 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7621285496471227655.jpg" aria-label="Lallie Brar on TikTok, video 2 of 6">
               <source src="/Images/videos/7621285496471227655.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 2"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -400,7 +400,7 @@
         </div>
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7594217819001097480.jpg" aria-label="Lallie Brar on TikTok, video 3 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7594217819001097480.jpg" aria-label="Lallie Brar on TikTok, video 3 of 6">
               <source src="/Images/videos/7594217819001097480.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 3"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -409,7 +409,7 @@
         </div>
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7582744873950874888.jpg" aria-label="Lallie Brar on TikTok, video 4 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7582744873950874888.jpg" aria-label="Lallie Brar on TikTok, video 4 of 6">
               <source src="/Images/videos/7582744873950874888.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 4"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -418,7 +418,7 @@
         </div>
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7483675855932099845.jpg" aria-label="Lallie Brar on TikTok, video 5 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7483675855932099845.jpg" aria-label="Lallie Brar on TikTok, video 5 of 6">
               <source src="/Images/videos/7483675855932099845.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 5"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -427,7 +427,7 @@
         </div>
         <div class="sg-reel-item">
           <div class="sg-player">
-            <video preload="metadata" playsinline controls poster="/Images/videos/7301505500963818757.jpg" aria-label="Lallie Brar on TikTok, video 6 of 6">
+            <video preload="none" playsinline controls poster="/Images/videos/7301505500963818757.jpg" aria-label="Lallie Brar on TikTok, video 6 of 6">
               <source src="/Images/videos/7301505500963818757.web.mp4" type="video/mp4">
             </video>
             <button type="button" class="sg-play" aria-label="Play video 6"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -644,7 +644,7 @@
 <footer class="lallie-footer">
   <div class="footer-main">
     <div class="footer-portrait">
-      <img src="/Images/footer-portrait-cutout.png" alt="Lallie Brar, Real Estate Broker with Royal LePage Flower City Realty" width="864" height="1156" loading="lazy" decoding="async">
+      <picture><source srcset="/Images/footer-portrait-cutout.webp" type="image/webp"><img src="/Images/footer-portrait-cutout.png" alt="Lallie Brar, Real Estate Broker with Royal LePage Flower City Realty" width="864" height="1156" loading="lazy" decoding="async"></picture>
     </div>
     <div class="footer-content">
       <div class="brand-row">
@@ -742,7 +742,15 @@
   <span class="wa-tip" aria-hidden="true">Chat on WhatsApp</span>
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
 </a>
+<a class="wa-fab fab-ig" href="https://www.instagram.com/lalliebrar/" target="_blank" rel="noopener noreferrer" aria-label="Follow Lallie Brar on Instagram">
+  <span class="wa-tip" aria-hidden="true">Follow on Instagram</span>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+</a>
+<a class="wa-fab fab-tt" href="https://www.tiktok.com/@lalliebrar" target="_blank" rel="noopener noreferrer" aria-label="Follow Lallie Brar on TikTok">
+  <span class="wa-tip" aria-hidden="true">Follow on TikTok</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+</a>
 
-<script src="/script.js"></script>
+<script src="/script.js" defer></script>
 </body>
 </html>
