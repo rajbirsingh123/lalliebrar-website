@@ -276,6 +276,8 @@
 .ph-copy,.ph-side{position:relative;z-index:3;align-self:end;padding:0 0 clamp(90px,13vw,190px)}
 .ph-copy{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
 .ph-copy .ph-actions{justify-content:center}
+/* Nudge the experience column toward the left edge of the screen on desktop */
+.ph-copy{left:clamp(-56px,-3.5vw,-20px)}
 .ph-side{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
 .ph-side .ph-actions{justify-content:center}
 /* Both columns share rows: numbers on one line, buttons on another, regardless of label length */
@@ -495,7 +497,7 @@
   .ph-grid{grid-template-rows:none}
   .ph-photo{grid-row:auto}
   .ph-copy,.ph-side{display:block;grid-row:auto;text-align:center;padding:0}
-  .ph-copy{margin-top:clamp(70px,11vw,150px)}
+  .ph-copy{margin-top:clamp(70px,11vw,150px);left:0}
   .ph-copy .ph-stat,.ph-side .ph-stat{margin-top:0}
   .ph-stat{text-align:center;margin-bottom:18px}
   .ph-actions{justify-content:center}
