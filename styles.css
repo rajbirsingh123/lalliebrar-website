@@ -816,9 +816,14 @@ header.pillbar{position:sticky;top:0;z-index:50;height:var(--header-h);backgroun
 .wa-fab.fab-tt:hover,.wa-fab.fab-tt:focus-visible{background:#262626;box-shadow:0 18px 40px -10px rgba(0,0,0,.65)}
 .wa-fab.fab-tt::after{border-color:rgba(0,0,0,.35);animation-delay:1.7s}
 .wa-fab.fab-tt svg{width:28px;height:28px}
+.wa-fab.fab-fb{bottom:262px;background:#1877f2;box-shadow:0 14px 34px -10px rgba(24,119,242,.6)}
+.wa-fab.fab-fb:hover,.wa-fab.fab-fb:focus-visible{background:#1261c9;box-shadow:0 18px 40px -10px rgba(24,119,242,.7)}
+.wa-fab.fab-fb::after{border-color:rgba(24,119,242,.5);animation-delay:2.55s}
+.wa-fab.fab-fb svg{width:30px;height:30px}
 @media (max-width:560px){
   .wa-fab.fab-ig{bottom:86px}.wa-fab.fab-ig svg{width:26px;height:26px}
   .wa-fab.fab-tt{bottom:154px}.wa-fab.fab-tt svg{width:24px;height:24px}
+  .wa-fab.fab-fb{bottom:222px}.wa-fab.fab-fb svg{width:26px;height:26px}
 }
 
 /* ==========================================================
