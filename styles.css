@@ -384,9 +384,7 @@ textarea{min-height:140px;resize:vertical}
 .footer-bottom-inner{max-width:1600px;margin:0 auto;padding:35px 5%;min-height:210px;
   display:grid;grid-template-columns:65px 1fr 1px 1.5fr;gap:30px;align-items:center}
 .footer-house{display:flex;align-items:center}
-.footer-house .mk{width:46px}
-.footer-house .mk-ltr{font-size:1.85rem}
-.footer-house .mk-leaf{width:15px;height:15px}
+.footer-house .mk{width:62px}
 .footer-tagline{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-size:clamp(38px,3.5vw,57px);color:#fff;white-space:nowrap}
 .tagline-line{height:3px;width:65%;margin:5px auto 0;background:var(--orange);border-radius:50%;transform:rotate(-3deg)}
 .footer-divider{height:90px;width:1px;background:var(--beige-2)}
@@ -423,25 +421,9 @@ textarea{min-height:140px;resize:vertical}
 header.pillbar{position:sticky;top:0;z-index:50;height:var(--header-h);background:var(--ivory);border-bottom:1px solid var(--beige-2)}
 .pb-in{position:relative;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}
 .hlogo{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
-/* Monogram: Sunset Orange roofline, Canadian maple leaf, serif LB on a Pine rule */
-.mk{display:inline-flex;flex-direction:column;align-items:stretch;flex:none;
-  width:42px;padding:0;line-height:1}
-.mk-roof{display:block;width:100%;height:11px;margin-bottom:1px;overflow:visible}
-.mk-roof path{fill:none;stroke:var(--orange);stroke-width:3;
-  stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
-.mk-leaf{display:block;width:14px;height:14px;margin:1px auto 0}
-.mk-leaf path{fill:#d52b1e}
-.mk-ltr{font-family:var(--serif);font-weight:700;font-size:1.7rem;line-height:.95;
-  letter-spacing:-.055em;color:var(--ink);text-align:center}
-.mk::after{content:"";display:block;height:2px;border-radius:2px;background:var(--gold);
-  margin-top:4px;transition:background .3s}
-.hlogo:hover .mk-roof path{stroke:var(--orange-dark)}
-
-/* Dark-band variant used in the footer */
-.mk-dark .mk-ltr{color:#fff}
-.mk-dark .mk-roof path{stroke:var(--tangerine)}
-.mk-dark .mk-leaf path{fill:#e8402f}
-.mk-dark::after{background:var(--tangerine)}
+/* Monogram: Lallie Brar house + LB mark, recoloured to Nile Blue / Sunset Orange (dark variant for the footer) */
+.mk{display:inline-flex;flex:none;width:54px;line-height:1}
+.mk img{display:block;width:100%;height:auto}
 .hlogo-text{display:flex;flex-direction:column;line-height:1.2}
 .hlogo .nm{font-size:1.08rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
 .hlogo-sub{font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px;white-space:nowrap}
@@ -647,8 +629,7 @@ header.pillbar{position:sticky;top:0;z-index:50;height:var(--header-h);backgroun
   .explore-column,.footer-areas{border-left:none;border-top:1px solid var(--beige-2);padding:30px 0 0;min-height:auto}
   .cta-column{grid-column:auto}
   .footer-tagline{font-size:36px;white-space:normal}
-  .footer-house .mk{width:40px}
-  .footer-house .mk-ltr{font-size:1.6rem}
+  .footer-house .mk{width:50px}
   .footer-bottom-inner{padding:35px 22px}
 }
 @media (prefers-reduced-motion:reduce){

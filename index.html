@@ -270,20 +270,22 @@
 .poster-hero::before{content:"";position:absolute;inset:0;pointer-events:none;
   background:
     radial-gradient(ellipse 46% 58% at 16% 34%,rgba(255,255,255,.7),transparent 70%)}
-.ph-grid{position:relative;z-index:1;flex:1;width:100%;max-width:1240px;margin:0 auto;padding:calc(var(--namefs)*.78) 24px 0;
-  display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;
-  gap:clamp(24px,4vw,64px)}
+.ph-grid{position:relative;z-index:1;flex:1;width:100%;max-width:1440px;margin:0 auto;padding:calc(var(--namefs)*.78) 24px 0;
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.1fr);align-items:center;
+  gap:clamp(16px,2.2vw,36px)}
 .ph-copy,.ph-side{position:relative;z-index:3;align-self:end;padding:0 0 clamp(90px,13vw,190px)}
 .ph-copy{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
 .ph-copy .ph-actions{justify-content:center}
-/* Nudge the experience column toward the left edge of the screen on desktop */
-.ph-copy{left:clamp(-56px,-3.5vw,-20px)}
 .ph-side{text-align:center;padding:0;align-self:start;margin-top:clamp(70px,11vw,150px)}
+/* Desktop column order: experience | #1 Most Trusted | portrait */
+.ph-copy{grid-column:1}
+.ph-side{grid-column:2}
+/* The portrait is absolutely positioned; auto placement makes the whole grid its containing block */
+.ph-photo{grid-column:auto;grid-row:auto}
 .ph-side .ph-actions{justify-content:center}
 /* Both columns share rows: numbers on one line, buttons on another, regardless of label length */
 @supports (grid-template-rows:subgrid){
   .ph-grid{grid-template-rows:auto auto 1fr}
-  .ph-photo{grid-row:1/4}
   .ph-copy,.ph-side{display:grid;grid-template-rows:subgrid;grid-row:1/3;align-self:stretch;margin-top:0;justify-items:center}
   .ph-copy .ph-stat,.ph-side .ph-stat{margin-top:clamp(70px,11vw,150px);align-self:start}
   .ph-copy .ph-actions,.ph-side .ph-actions{align-self:start}
@@ -324,13 +326,17 @@
 .ph-actions .btn-call{font-size:1.1rem;letter-spacing:.04em;font-weight:700;padding:13px 30px;font-variant-numeric:lining-nums tabular-nums}
 .ph-actions .btn-call .btn-ico{width:20px;height:20px}
 
-/* Portrait on the right */
-.ph-photo{position:relative;z-index:2;align-self:end;justify-self:center;width:100%;max-width:640px;margin-top:calc(var(--namefs)*-.78);
+/* Portrait on the right, sized so the head rises .3em in front of the last "r" of the name (layered, 3D look).
+   Head top is 3.65% down the cutout and its centre is 57.6% across; the name's baseline sits
+   34px + .904em below the section top and the last "r" is centred 2.247em right of the page centre. */
+.poster-hero{--ph-img-h:calc((100vh - var(--header-h) + 116px - var(--namefs)*.604)/.9635)}
+.ph-photo{position:absolute;z-index:2;bottom:0;right:calc(50% - var(--namefs)*2.247 - var(--ph-img-h)*.318);
+  width:auto;max-width:none;margin:0;
   display:flex;justify-content:center;align-items:flex-end}
 .ph-photo::after{content:"";position:absolute;z-index:0;left:50%;bottom:0;width:60%;height:22px;
   background:rgba(4,62,82,.3);border-radius:50%;filter:blur(14px);transform:translateX(-50%)}
 .ph-photo img{position:relative;z-index:1;display:block;width:auto;max-width:100%;
-  height:min(calc(100vh - var(--header-h) + 150px - 34px - var(--namefs)*.66 + 48px),940px);object-fit:contain;object-position:bottom;
+  height:var(--ph-img-h);max-width:none;object-fit:contain;object-position:bottom;
   filter:drop-shadow(0 22px 34px rgba(4,62,82,.28))}
 
 /* Entrance choreography: each element pops in one after another */
@@ -496,17 +502,18 @@
   .ph-grid{grid-template-columns:1fr;gap:12px;padding-top:calc(var(--namefs)*1.45)}
   .ph-grid{grid-template-rows:none}
   .ph-photo{grid-row:auto}
+  .ph-copy,.ph-side,.ph-photo{grid-column:auto}
   .ph-copy,.ph-side{display:block;grid-row:auto;text-align:center;padding:0}
-  .ph-copy{margin-top:clamp(70px,11vw,150px);left:0}
+  .ph-copy{margin-top:clamp(70px,11vw,150px)}
   .ph-copy .ph-stat,.ph-side .ph-stat{margin-top:0}
   .ph-stat{text-align:center;margin-bottom:18px}
   .ph-actions{justify-content:center}
   .ph-actions .btn{padding:14px 22px;font-size:.7rem}
   .ph-actions .btn{min-width:280px}
   .ph-actions .btn-call{font-size:1rem;padding:12px 22px}
-  .ph-photo{order:3;max-width:380px;margin-top:14px;justify-self:center}
+  .ph-photo{order:3;position:relative;right:auto;bottom:auto;width:100%;max-width:380px;margin-top:14px;justify-self:center}
   .ph-side{margin-top:18px}
-  .ph-photo img{height:auto;width:min(70vw,340px)}
+  .ph-photo img{height:auto;width:min(70vw,340px);max-width:100%}
 }
 @media (max-width:480px){
   .ph-stat strong{font-size:3.4rem}
@@ -528,7 +535,7 @@
 
 <header class="pillbar">
   <div class="pb-in">
-    <a href="/" class="hlogo" aria-label="Lallie Brar home"><span class="mk" aria-hidden="true"><svg class="mk-roof" viewBox="0 0 42 11" focusable="false"><path d="M2.5 8.8 L21 2.2 L39.5 8.8"/></svg><svg class="mk-leaf" viewBox="-18.6 -22 41 40.6" focusable="false"><path d="M0,-21.4 l-1.8,3.4 c-0.2,0.4 -0.6,0.3 -1,0.1 l-2.6,-1.3 1.9,10.3 c0.4,1.9 -0.9,1.9 -1.5,1.1 l-4.6,-5.1 -0.7,2.6 c-0.1,0.3 -0.5,0.7 -1.1,0.6 l-5.8,-1.2 1.5,5.5 c0.3,1.2 0.6,1.7 -0.3,2 l-2,0.9 9.6,7.8 c0.4,0.3 0.6,0.9 0.4,1.4 l-0.8,2.8 9.1,-1.6 c0.3,0 0.7,0.3 0.7,0.6 l0.2,9.6 h1.4 l0.2,-9.6 c0,-0.3 0.4,-0.6 0.7,-0.6 l9.1,1.6 -0.8,-2.8 c-0.2,-0.5 0,-1.1 0.4,-1.4 l9.6,-7.8 -2,-0.9 c-0.9,-0.3 -0.6,-0.8 -0.3,-2 l1.5,-5.5 -5.8,1.2 c-0.6,0.1 -1,-0.3 -1.1,-0.6 l-0.7,-2.6 -4.6,5.1 c-0.6,0.8 -1.9,0.8 -1.5,-1.1 l1.9,-10.3 -2.6,1.3 c-0.4,0.2 -0.8,0.3 -1,-0.1 z"/></svg><span class="mk-ltr">LB</span></span><span class="hlogo-text"><span class="nm gold-name">Lallie Brar</span><small class="hlogo-sub">Real Estate Broker</small></span></a>
+    <a href="/" class="hlogo" aria-label="Lallie Brar home"><span class="mk" aria-hidden="true"><img src="/Images/logo-mark.png" alt="" width="224" height="195" decoding="async"></span><span class="hlogo-text"><span class="nm gold-name">Lallie Brar</span><small class="hlogo-sub">Real Estate Broker</small></span></a>
     <ul class="nav-links glass">
         <li><a href="/listings/">Listings</a></li>
         <li class="has-sub">
@@ -982,7 +989,7 @@
       </svg>
     </div>
     <div class="footer-bottom-inner">
-      <div class="footer-house"><span class="mk mk-dark" aria-hidden="true"><svg class="mk-roof" viewBox="0 0 42 11" focusable="false"><path d="M2.5 8.8 L21 2.2 L39.5 8.8"/></svg><svg class="mk-leaf" viewBox="-18.6 -22 41 40.6" focusable="false"><path d="M0,-21.4 l-1.8,3.4 c-0.2,0.4 -0.6,0.3 -1,0.1 l-2.6,-1.3 1.9,10.3 c0.4,1.9 -0.9,1.9 -1.5,1.1 l-4.6,-5.1 -0.7,2.6 c-0.1,0.3 -0.5,0.7 -1.1,0.6 l-5.8,-1.2 1.5,5.5 c0.3,1.2 0.6,1.7 -0.3,2 l-2,0.9 9.6,7.8 c0.4,0.3 0.6,0.9 0.4,1.4 l-0.8,2.8 9.1,-1.6 c0.3,0 0.7,0.3 0.7,0.6 l0.2,9.6 h1.4 l0.2,-9.6 c0,-0.3 0.4,-0.6 0.7,-0.6 l9.1,1.6 -0.8,-2.8 c-0.2,-0.5 0,-1.1 0.4,-1.4 l9.6,-7.8 -2,-0.9 c-0.9,-0.3 -0.6,-0.8 -0.3,-2 l1.5,-5.5 -5.8,1.2 c-0.6,0.1 -1,-0.3 -1.1,-0.6 l-0.7,-2.6 -4.6,5.1 c-0.6,0.8 -1.9,0.8 -1.5,-1.1 l1.9,-10.3 -2.6,1.3 c-0.4,0.2 -0.8,0.3 -1,-0.1 z"/></svg><span class="mk-ltr">LB</span></span></div>
+      <div class="footer-house"><span class="mk mk-dark" aria-hidden="true"><img src="/Images/logo-mark-dark.png" alt="" width="224" height="195" decoding="async"></span></div>
       <div>
         <div class="footer-tagline">Live Beyond Ordinary.</div>
         <div class="tagline-line"></div>
